@@ -100,6 +100,17 @@ export default function SkillsPage() {
       ]
     },
     {
+  title: 'Artificial Intelligence & Generative AI',
+  skills: [
+    'Generative AI',
+    'Large Language Models (LLMs)',
+    'Prompt Engineering',
+    'Retrieval-Augmented Generation (RAG)',
+    'Vector Embeddings',
+    'AI Agents',
+  ]
+},
+    {
       title: 'Soft Skills',
       skills: [
         'Teamwork',

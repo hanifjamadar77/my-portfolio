@@ -29,17 +29,18 @@ export default function HeroProfile() {
   const badges = [
     { label: 'Linux', variant: 'blue' },
     { label: 'Java Programming', variant: 'blue' },
-    { label: 'Frontend/Backend', variant: 'blue' }
+    { label: 'Python Programming', variant: 'blue' },
+    { label: 'Generative AI Enthusiast', variant: 'blue' }
   ];
 
   const roles = [
-    { label: 'Project Managemant', variant: 'blue' },
-    { label: 'Networking', variant: 'blue' }
+    { label: 'Project Management', variant: 'blue' },
+    { label: 'Software Testing', variant: 'blue' }
   ];
 
   const stats = [
-    { icon: MapPin, label: 'Location', value: 'Wagholi, Pune' },
-    { icon: Briefcase, label: 'Expertise', value: 'Mobile App Developer' },
+    { icon: MapPin, label: 'Location', value: 'Hinjewadi, Pune, Maharashtra, India' },
+    { icon: Briefcase, label: 'Expertise', value: 'AI Application Developer' },
     // { icon: Award, label: 'Certifications', value: 'Google/AWS/Azure' }
   ];
 
